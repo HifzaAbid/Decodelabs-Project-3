@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retro Calc</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+  <h1 class="page-heading">Retro Calculator <span>— Calculate Easily</span></h1><br>
+</div>
+
+<div class="device">
+  <div class="brand">
+    <span class="dot" id="powerDot"></span>
+    <span class="brand-name">RETRO&nbsp;CALC&nbsp;·&nbsp;100</span>
+  </div>
+
+  <div class="screen">
+    <div class="screen-history" id="history"></div>
+    <div class="screen-main" id="display">0</div>
+  </div>
+
+  <div class="pad">
+    <button class="key key--fn" data-action="clear">AC</button>
+    <button class="key key--fn" data-action="backspace">⌫</button>
+    <button class="key key--fn" data-action="percent">%</button>
+    <button class="key key--op" data-action="operator" data-value="÷">÷</button>
+
+    <button class="key key--num" data-action="number" data-value="7">7</button>
+    <button class="key key--num" data-action="number" data-value="8">8</button>
+    <button class="key key--num" data-action="number" data-value="9">9</button>
+    <button class="key key--op" data-action="operator" data-value="×">×</button>
+
+    <button class="key key--num" data-action="number" data-value="4">4</button>
+    <button class="key key--num" data-action="number" data-value="5">5</button>
+    <button class="key key--num" data-action="number" data-value="6">6</button>
+    <button class="key key--op" data-action="operator" data-value="−">−</button>
+
+    <button class="key key--num" data-action="number" data-value="1">1</button>
+    <button class="key key--num" data-action="number" data-value="2">2</button>
+    <button class="key key--num" data-action="number" data-value="3">3</button>
+    <button class="key key--op" data-action="operator" data-value="+">+</button>
+
+    <button class="key key--num key--wide" data-action="number" data-value="0">0</button>
+    <button class="key key--num" data-action="decimal">.</button>
+    <button class="key key--eq" data-action="equals">=</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
